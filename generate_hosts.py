@@ -29,7 +29,6 @@ SOURCES = [
     "https://someonewhocares.org/hosts/hosts",
     "https://sysctl.org/cameleon/hosts",
     "https://winhelp2002.mvps.org/hosts.txt",
-    "https://www.hostsfile.org/Downloads/hosts.txt",
     "https://raw.githubusercontent.com/Goooler/1024_hosts/refs/heads/master/hosts",
     "https://raw.githubusercontent.com/badmojr/1Hosts/refs/heads/master/Xtra/hosts.txt",
 ]
